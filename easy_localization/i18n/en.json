@@ -1,0 +1,15 @@
+{
+  "test": "test_en",
+  "day": {
+    "zero": "{} days",
+    "one": "{} day",
+    "two": "{} days",
+    "few": "{} few days",
+    "many": "{} many days",
+    "other": "{} other days"
+  },
+  "hats": ":/hats.json",
+  "hat_other": {
+    "other": "other hats"
+  }
+}
